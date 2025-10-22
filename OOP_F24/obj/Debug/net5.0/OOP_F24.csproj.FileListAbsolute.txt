@@ -1,0 +1,16 @@
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\bin\Debug\net5.0\OOP_F24.exe
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\bin\Debug\net5.0\OOP_F24.deps.json
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\bin\Debug\net5.0\OOP_F24.runtimeconfig.json
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\bin\Debug\net5.0\OOP_F24.runtimeconfig.dev.json
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\bin\Debug\net5.0\OOP_F24.dll
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\bin\Debug\net5.0\ref\OOP_F24.dll
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\bin\Debug\net5.0\OOP_F24.pdb
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\OOP_F24.csprojAssemblyReference.cache
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\OOP_F24.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\OOP_F24.AssemblyInfoInputs.cache
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\OOP_F24.AssemblyInfo.cs
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\OOP_F24.csproj.CoreCompileInputs.cache
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\OOP_F24.dll
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\ref\OOP_F24.dll
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\OOP_F24.pdb
+C:\Users\Toshiba\source\repos\OOP_F24\OOP_F24\obj\Debug\net5.0\OOP_F24.genruntimeconfig.cache
